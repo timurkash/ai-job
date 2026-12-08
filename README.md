@@ -75,6 +75,7 @@
 - [README.md](README.md) — главная страница и правила ведения базы.
 - [00-inbox/](00-inbox/) — неразобранные термины, вопросы и наблюдения.
 - [01-fundamentals/](01-fundamentals/) — математика, статистика, ML и основы ИИ.
+  - [rnn-cnn.md](01-fundamentals/rnn-cnn.md) — архитектуры RNN, LSTM, GRU и CNN.
 - [02-llm/](02-llm/)
   - [gpt.md](02-llm/gpt.md) — GPT: устройство, обучение и inference.
   - [transformer.md](02-llm/transformer.md) — архитектура Transformer.
