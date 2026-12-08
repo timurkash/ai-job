@@ -32,9 +32,9 @@
 
 GPT-подобная модель обучается оценивать вероятность следующего токена по предыдущему контексту:
 
-\[
+$$
 P(x_t \mid x_1, x_2, \ldots, x_{t-1})
-\]
+$$
 
 Здесь:
 - \(x_1, \ldots, x_{t-1}\) — уже имеющиеся токены;
@@ -52,11 +52,11 @@ P(x_t \mid x_1, x_2, \ldots, x_{t-1})
 
 Упрощённый путь входного текста через модель:
 
-\[
+$$
 \text{Text} \rightarrow \text{Tokenizer} \rightarrow \text{Token IDs}
 \rightarrow \text{Embeddings} \rightarrow \text{Transformer}
 \rightarrow \text{Logits}
-\]
+$$
 
 Основные компоненты:
 
@@ -78,10 +78,10 @@ GPT генерирует текст слева направо. При обуче
 
 Это обеспечивает авторегрессионный режим:
 
-\[
+$$
 P(x_1, \ldots, x_n) =
 \prod_{t=1}^{n} P(x_t \mid x_1, \ldots, x_{t-1})
-\]
+$$
 
 Именно поэтому GPT может генерировать последовательность токен за токеном.
 
@@ -126,11 +126,11 @@ P(x_1, \ldots, x_n) =
 5. Выбранный токен добавляется к контексту.
 6. Модель повторяет вычисление, пока не достигнет условия остановки.
 
-\[
+$$
 \text{Prompt} \rightarrow \text{Tokenization} \rightarrow
 \text{Model} \rightarrow \text{Logits} \rightarrow
 \text{Decoding} \rightarrow \text{Next token}
-\]
+$$
 
 На практике inference часто делят на две фазы:
 
