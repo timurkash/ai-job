@@ -70,28 +70,25 @@
 
 ## 4. Структура репозитория
 
-По мере накопления материалов используем тематические разделы:
+По мере накопления материалов используем тематические разделы. Ссылки ведут непосредственно в соответствующие каталоги и файлы репозитория.
 
-```text
-ai-job/
-├── README.md
-├── 00-inbox/                 # Неразобранные термины, вопросы и наблюдения
-├── 01-fundamentals/          # Математика, статистика, ML и основы ИИ
-├── 02-llm/                   # LLM, Transformer, Attention, токены, inference
-│   ├── [gpt.md](02-llm/gpt.md)               # GPT: устройство, обучение и inference
-│   ├── [transformer.md](02-llm/transformer.md) # Архитектура Transformer
-│   └── [attention.md](02-llm/attention.md)   # Bidirectional, Causal и Cross-Attention
-├── 03-prompting/             # Prompt Engineering, structured output
-├── 04-rag/                   # Embeddings, vector search, hybrid search, reranking
-├── 05-agents/                # AI Agents, tool calling, MCP, orchestration
-├── 06-mlops-llmops/          # Обучение, serving, evals, observability
-├── 07-ai-architecture/       # Архитектура, trade-offs, масштабирование, SLA
-│   └── ai-algorithm-map.md    # Карта алгоритмов, моделей и инженерных механизмов AI
-├── 08-infrastructure/        # Python, Go, API, Docker, Kubernetes, GPU
-├── 09-interview-questions/   # Вопросы и подготовленные ответы
-├── 10-practice/              # Эксперименты, код и практические задания
-└── glossary.md               # Общий словарь терминов
-```
+- [README.md](README.md) — главная страница и правила ведения базы.
+- [00-inbox/](00-inbox/) — неразобранные термины, вопросы и наблюдения.
+- [01-fundamentals/](01-fundamentals/) — математика, статистика, ML и основы ИИ.
+- [02-llm/](02-llm/)
+  - [gpt.md](02-llm/gpt.md) — GPT: устройство, обучение и inference.
+  - [transformer.md](02-llm/transformer.md) — архитектура Transformer.
+  - [attention.md](02-llm/attention.md) — Bidirectional, Causal и Cross-Attention.
+- [03-prompting/](03-prompting/) — Prompt Engineering, structured output.
+- [04-rag/](04-rag/) — Embeddings, vector search, hybrid search, reranking.
+- [05-agents/](05-agents/) — AI Agents, tool calling, MCP, orchestration.
+- [06-mlops-llmops/](06-mlops-llmops/) — обучение, serving, evals, observability.
+- [07-ai-architecture/](07-ai-architecture/) — архитектура, trade-offs, масштабирование, SLA.
+  - [ai-algorithm-map.md](07-ai-architecture/ai-algorithm-map.md) — карта алгоритмов, моделей и инженерных механизмов AI.
+- [08-infrastructure/](08-infrastructure/) — Python, Go, API, Docker, Kubernetes, GPU.
+- [09-interview-questions/](09-interview-questions/) — вопросы и подготовленные ответы.
+- [10-practice/](10-practice/) — эксперименты, код и практические задания.
+- [glossary.md](glossary.md) — общий словарь терминов.
 
 Структура предварительная. Новые разделы можно добавлять, а существующие — менять, если это улучшает навигацию. Не нужно создавать отдельный файл для каждого случайно услышанного слова: сначала такие записи попадают в `00-inbox`.
 
