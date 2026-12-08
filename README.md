@@ -11,6 +11,7 @@
   - [GPT](02-llm/gpt.md)
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
+  - [Карта алгоритмов и технологий AI](07-ai-architecture/ai-algorithm-map.md)
 - [Шаблон записи нового знания](#5-шаблон-записи-нового-знания)
 - [Как разбирать «серую зону»](#6-как-разбирать-серую-зону)
 - [Правила качества](#7-правила-качества)
@@ -85,6 +86,7 @@ ai-job/
 ├── 05-agents/                # AI Agents, tool calling, MCP, orchestration
 ├── 06-mlops-llmops/          # Обучение, serving, evals, observability
 ├── 07-ai-architecture/       # Архитектура, trade-offs, масштабирование, SLA
+│   └── ai-algorithm-map.md    # Карта алгоритмов, моделей и инженерных механизмов AI
 ├── 08-infrastructure/        # Python, Go, API, Docker, Kubernetes, GPU
 ├── 09-interview-questions/   # Вопросы и подготовленные ответы
 ├── 10-practice/              # Эксперименты, код и практические задания
