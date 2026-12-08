@@ -76,11 +76,11 @@ Self-attention позволяет каждому токену учитывать
 
 Формула Scaled Dot-Product Attention:
 
-[
-Attention(Q,K,V)=softmaxleft(\frac{QK^T}{\sqrt{d_k}}\right)V
-]
+$$
+Attention(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+$$
 
-Где (d_k) — размерность векторов Key. Деление на (sqrt{d_k}) помогает контролировать масштаб значений перед Softmax.
+Где $d_k$ — размерность векторов Key. Деление на $\sqrt{d_k}$ помогает контролировать масштаб значений перед Softmax.
 
 Интуитивно:
 1. Query сравнивается с Key.
@@ -101,9 +101,9 @@ Attention(Q,K,V)=softmaxleft(\frac{QK^T}{\sqrt{d_k}}\right)V
 
 Упрощённо:
 
-[
+$$
 FFN(x)=W_2\,\sigma(W_1x+b_1)+b_2
-]
+$$
 
 Здесь (W_1) и (W_2) — обучаемые матрицы, а (sigma) — функция активации. В реальных архитектурах используются разные варианты FFN и активаций, например GELU или SwiGLU.
 
@@ -115,9 +115,9 @@ Attention смешивает информацию между позициями,
 
 Упрощённо:
 
-[
+$$
 y=x+F(x)
-]
+$$
 
 **Layer Normalization** нормализует активации и помогает стабилизировать обучение. В разных Transformer-архитектурах порядок нормализации и residual connections может отличаться.
 
@@ -156,9 +156,9 @@ Decoder-only модель, например GPT-подобная, использ
 
 Это обеспечивает авторегрессионную генерацию:
 
-[
+$$
 P(x_1,\ldots,x_n)=\prod_{t=1}^{n}P(x_t\mid x_1,\ldots,x_{t-1})
-]
+$$
 
 ### Encoder–Decoder
 
@@ -220,9 +220,9 @@ Transformer вычисляет представления и оценки ток
 
 В стандартном dense self-attention вычисление матрицы взаимодействий между позициями имеет квадратичную зависимость от длины последовательности по времени и объёму промежуточных attention scores:
 
-[
+$$
 O(n^2)
-]
+$$
 
 где (n) — длина последовательности.
 
@@ -267,7 +267,7 @@ Transformer — это архитектура нейронной сети для
 1. Чем Transformer отличается от RNN и LSTM?
 2. Почему attention называется self-attention?
 3. Для чего нужны Query, Key и Value?
-4. Зачем делить (QK^T) на (sqrt{d_k})?
+4. Зачем делить $QK^T$ на $\sqrt{d_k}$?
 5. Чем Multi-Head Attention отличается от одного Attention Head?
 6. Зачем Transformer нужен positional encoding?
 7. В чём разница между Encoder-only, Decoder-only и Encoder–Decoder?
