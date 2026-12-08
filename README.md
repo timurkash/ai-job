@@ -10,6 +10,7 @@
 - [Структура репозитория и материалы](#4-структура-репозитория)
   - [GPT](02-llm/gpt.md)
   - [Transformer](02-llm/transformer.md)
+  - [Attention](02-llm/attention.md)
 - [Шаблон записи нового знания](#5-шаблон-записи-нового-знания)
 - [Как разбирать «серую зону»](#6-как-разбирать-серую-зону)
 - [Правила качества](#7-правила-качества)
@@ -77,7 +78,8 @@ ai-job/
 ├── 01-fundamentals/          # Математика, статистика, ML и основы ИИ
 ├── 02-llm/                   # LLM, Transformer, Attention, токены, inference
 │   ├── [gpt.md](02-llm/gpt.md)               # GPT: устройство, обучение и inference
-│   └── [transformer.md](02-llm/transformer.md) # Архитектура Transformer
+│   ├── [transformer.md](02-llm/transformer.md) # Архитектура Transformer
+│   └── [attention.md](02-llm/attention.md)   # Bidirectional, Causal и Cross-Attention
 ├── 03-prompting/             # Prompt Engineering, structured output
 ├── 04-rag/                   # Embeddings, vector search, hybrid search, reranking
 ├── 05-agents/                # AI Agents, tool calling, MCP, orchestration
