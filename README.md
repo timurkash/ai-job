@@ -85,7 +85,7 @@
 - [05-agents/](05-agents/) — AI Agents, tool calling, MCP, orchestration.
 - [06-mlops-llmops/](06-mlops-llmops/) — обучение, serving, evals, observability.
 - [07-ai-architecture/](07-ai-architecture/) — архитектура, trade-offs, масштабирование, SLA.
-  - [ai-algorithm-map.md](07-ai-architecture/ai-algorithm-map.md) — карта алгоритмов, моделей и инженерных механизмов AI.
+  - [ai-algorithm-map.md](07-ai-architecture/ai-algorithm-map.md) — карта алгоритмов, моделей и инженерных механизмов AI.\n  - [ai-native-repository.md](07-ai-architecture/ai-native-repository.md) — проектирование репозитория для AI-native development: README, AGENTS.md, docs, ADR, tests, CI/CD, skills, Context Engineering и безопасность.
 - [08-infrastructure/](08-infrastructure/) — Python, Go, API, Docker, Kubernetes, GPU.
 - [09-interview-questions/](09-interview-questions/) — вопросы и подготовленные ответы.
 - [10-practice/](10-practice/) — эксперименты, код и практические задания.
