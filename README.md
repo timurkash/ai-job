@@ -11,7 +11,7 @@
   - [GPT](02-llm/gpt.md)
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
-  - [Карта алгоритмов и технологий AI](07-ai-architecture/ai-algorithm-map.md)
+  - [Карта алгоритмов и технологий AI](07-ai-architecture/ai-algorithm-map.md)\n  - [AI-Native Repository Architecture](07-ai-architecture/ai-native-repository.md) — организация репозитория для разработки с помощью AI-агентов
 - [Шаблон записи нового знания](#5-шаблон-записи-нового-знания)
 - [Как разбирать «серую зону»](#6-как-разбирать-серую-зону)
 - [Правила качества](#7-правила-качества)
