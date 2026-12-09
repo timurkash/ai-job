@@ -12,6 +12,7 @@
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
   - [Карта алгоритмов и технологий AI](07-ai-architecture/ai-algorithm-map.md)\n  - [AI-Native Repository Architecture](07-ai-architecture/ai-native-repository.md) — организация репозитория для разработки с помощью AI-агентов
+  - [Открытые вопросы AI-native development](11-ai-native-development/README.md) — исследовательский backlog вопросов о разработке AI-native продуктов
 - [Шаблон записи нового знания](#5-шаблон-записи-нового-знания)
 - [Как разбирать «серую зону»](#6-как-разбирать-серую-зону)
 - [Правила качества](#7-правила-качества)
@@ -89,6 +90,7 @@
 - [08-infrastructure/](08-infrastructure/) — Python, Go, API, Docker, Kubernetes, GPU.
 - [09-interview-questions/](09-interview-questions/) — вопросы и подготовленные ответы.
 - [10-practice/](10-practice/) — эксперименты, код и практические задания.
+- [11-ai-native-development/](11-ai-native-development/) — открытые вопросы о полном процессе создания AI-native продуктов: от идеи и требований до production и эксплуатации.
 - [glossary.md](glossary.md) — общий словарь терминов.
 
 Структура предварительная. Новые разделы можно добавлять, а существующие — менять, если это улучшает навигацию. Не нужно создавать отдельный файл для каждого случайно услышанного слова: сначала такие записи попадают в `00-inbox`.
