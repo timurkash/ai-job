@@ -82,3 +82,19 @@ RAG 2.0, Harness Engineering, Context Engineering, AgentOps и Evidence Engineer
 ## Критерий освоения
 
 Уметь спроектировать ограниченную агентную систему, описать runtime, state model, identity, permissions, tool contracts, evals, observability, security controls, failure recovery и unit economics — и аргументировать архитектурные решения.
+
+
+## Стандарты и экосистема: что отслеживать
+
+Новые стандарты и инструменты не следует добавлять в архитектуру только из-за популярности. Для каждого кандидата нужно оценивать зрелость, совместимость, модель безопасности, governance, поддержку ecosystem и стоимость миграции.
+
+Области наблюдения:
+- **Agent interoperability:** MCP, A2A и схемы передачи задач.
+- **API/tool contracts:** OpenAPI, JSON Schema и версионирование интерфейсов.
+- **Identity and authorization:** OAuth 2.0, OpenID Connect, workload identity, SPIFFE/SPIRE-подходы.
+- **Telemetry:** OpenTelemetry и совместимые форматы traces, metrics и logs.
+- **Security and supply chain:** SBOM, SLSA-подходы, artifact signing, dependency provenance.
+- **Model serving and interchange:** форматы обмена моделями, runtime и inference API.
+- **Evaluation and governance:** datasets, evaluation reports, model/system cards и audit records.
+
+Для каждого стандарта фиксировать: какую проблему решает, область применимости, зрелость, security model, interoperability, vendor lock-in, operational overhead и наличие референсной реализации.
