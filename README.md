@@ -12,6 +12,7 @@
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
   - [Карта алгоритмов и технологий AI](07-ai-architecture/ai-algorithm-map.md)\n  - [AI-Native Repository Architecture](07-ai-architecture/ai-native-repository.md) — организация репозитория для разработки с помощью AI-агентов
+  - [AI Systems Engineering](07-ai-architecture/ai-systems-engineering/README.md) — инженерная программа по архитектуре, оркестрации, данным, безопасности, качеству и эксплуатации AI-систем
   - [Открытые вопросы AI-native development](11-ai-native-development/README.md) — исследовательский backlog вопросов о разработке AI-native продуктов
 - [Шаблон записи нового знания](#5-шаблон-записи-нового-знания)
 - [Как разбирать «серую зону»](#6-как-разбирать-серую-зону)
