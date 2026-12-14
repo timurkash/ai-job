@@ -10,6 +10,7 @@
 - [Структура репозитория и материалы](#4-структура-репозитория)
   - [Machine Learning](01-fundamentals/machine-learning.md)
   - [Natural Language Processing](12-nlp/README.md)
+  - [Time Series](13-time-series/README.md)
   - [GPT](02-llm/gpt.md)
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
@@ -96,6 +97,7 @@
 - [10-practice/](10-practice/) — эксперименты, код и практические задания.
 - [11-ai-native-development/](11-ai-native-development/) — открытые вопросы о полном процессе создания AI-native продуктов: от идеи и требований до production и эксплуатации.
 - [12-nlp/](12-nlp/) — задачи обработки естественного языка, методы, модели, оценка качества и production NLP.
+- [13-time-series/](13-time-series/) — анализ временных рядов, статистические и ML-модели, forecasting, probabilistic forecasting, evaluation и anomaly detection.
 - [glossary.md](glossary.md) — общий словарь терминов.
 
 Структура предварительная. Новые разделы можно добавлять, а существующие — менять, если это улучшает навигацию. Не нужно создавать отдельный файл для каждого случайно услышанного слова: сначала такие записи попадают в `00-inbox`.
@@ -184,6 +186,7 @@
 |---|---|
 | Математика и ML | Линейная алгебра, теория вероятностей, статистика, оптимизация, ML-задачи, алгоритмы, метрики и валидация |
 | NLP | Classification, NER, Information Extraction, retrieval, similarity, summarization, translation и NLP evaluation |
+| Time Series | Анализ временных рядов, ARIMA/ETS, ML и Deep Learning для последовательностей, forecasting, backtesting и вероятностная оценка |
 | LLM Fundamentals | Tokenization, embeddings, Transformer, Attention, GPT, inference, decoding |
 | LLM Engineering | Контекстное окно, KV Cache, quantization, serving, inference optimization |
 | RAG | Chunking, embeddings, vector databases, BM25, hybrid search, reranking |
