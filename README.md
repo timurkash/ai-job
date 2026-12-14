@@ -8,6 +8,8 @@
 - [Основной принцип](#2-основной-принцип)
 - [Статусы знаний](#3-статусы-знаний)
 - [Структура репозитория и материалы](#4-структура-репозитория)
+  - [Machine Learning](01-fundamentals/machine-learning.md)
+  - [Natural Language Processing](12-nlp/README.md)
   - [GPT](02-llm/gpt.md)
   - [Transformer](02-llm/transformer.md)
   - [Attention](02-llm/attention.md)
@@ -78,6 +80,7 @@
 - [00-inbox/](00-inbox/) — неразобранные термины, вопросы и наблюдения.
 - [01-fundamentals/](01-fundamentals/) — математика, статистика, ML и основы ИИ.
   - [rnn-cnn.md](01-fundamentals/rnn-cnn.md) — архитектуры RNN, LSTM, GRU и CNN.
+  - [machine-learning.md](01-fundamentals/machine-learning.md) — задачи, алгоритмы, метрики, валидация и production ML.
 - [02-llm/](02-llm/)
   - [gpt.md](02-llm/gpt.md) — GPT: устройство, обучение и inference.
   - [transformer.md](02-llm/transformer.md) — архитектура Transformer.
@@ -92,6 +95,7 @@
 - [09-interview-questions/](09-interview-questions/) — вопросы и подготовленные ответы.
 - [10-practice/](10-practice/) — эксперименты, код и практические задания.
 - [11-ai-native-development/](11-ai-native-development/) — открытые вопросы о полном процессе создания AI-native продуктов: от идеи и требований до production и эксплуатации.
+- [12-nlp/](12-nlp/) — задачи обработки естественного языка, методы, модели, оценка качества и production NLP.
 - [glossary.md](glossary.md) — общий словарь терминов.
 
 Структура предварительная. Новые разделы можно добавлять, а существующие — менять, если это улучшает навигацию. Не нужно создавать отдельный файл для каждого случайно услышанного слова: сначала такие записи попадают в `00-inbox`.
@@ -178,7 +182,8 @@
 
 | Направление | Что изучаем |
 |---|---|
-| Математика и ML | Линейная алгебра, теория вероятностей, статистика, оптимизация, базовые ML-алгоритмы |
+| Математика и ML | Линейная алгебра, теория вероятностей, статистика, оптимизация, ML-задачи, алгоритмы, метрики и валидация |
+| NLP | Classification, NER, Information Extraction, retrieval, similarity, summarization, translation и NLP evaluation |
 | LLM Fundamentals | Tokenization, embeddings, Transformer, Attention, GPT, inference, decoding |
 | LLM Engineering | Контекстное окно, KV Cache, quantization, serving, inference optimization |
 | RAG | Chunking, embeddings, vector databases, BM25, hybrid search, reranking |
